@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumbodhi's Healing Space</title>
+    <style>
+        /* Soft, calming color palette */
+        :root {
+            --soft-blue: #E6F4FF;
+            --pure-white: #FFFFFF;
+            --sage-green: #D8E2DC;
+            --light-sage: #E8F5E9;
+            --text-dark: #333333;
+            --text-muted: #666666;
+        }
+
+        body {
+            font-family: 'Quicksand', 'Nunito', sans-serif;
+            background-color: var(--soft-blue);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: var(--pure-white);
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--sage-green);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .welcome-message {
+            background-color: var(--light-sage);
+            padding: 25px;
+            border-radius: 12px;
+            font-style: italic;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        section {
+            background-color: var(--pure-white);
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--sage-green);
+            border-bottom: 2px solid var(--soft-blue);
+            padding-bottom: 10px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: var(--text-dark);
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid var(--soft-blue);
+            border-radius: 8px;
+            font-family: inherit;
+        }
+
+        button {
+            background-color: var(--sage-green);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        button:hover {
+            background-color: #c5d6d0;
+        }
+
+        .quote {
+            background-color: var(--soft-blue);
+            padding: 15px;
+            border-left: 4px solid var(--sage-green);
+            font-style: italic;
+            margin: 15px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .education-note {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            font-style: normal;
+            margin-top: 10px;
+            padding: 12px;
+            background-color: rgba(216, 226, 220, 0.3);
+            border-radius: 8px;
+            border: 1px dashed var(--sage-green);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌿 Sumbodhi's Healing Space 🌿</h1>
+            <p>With love, from Nepean Hospital</p>
+        </header>
+
+        <div class="welcome-message">
+            <p>"Thank you, from the bottom of my heart. To every message, every visit, every quiet moment of kindness — you've been my light. To the nurses, therapists, and staff who greeted me with smiles — I see you. To my family and friends who held space for me, even when I couldn’t speak — I feel you. This journey is slower than I thought… but it’s beautiful, because I’m not walking it alone."</p>
+        </div>
+
+        <section id="recovery-update">
+            <h2>🌱 Recovery Update: One Step at a Time</h2>
+            <p>Every day brings a new reason to smile. I'm resting deeply, laughing more, and slowly finding joy in small things — morning light through the window, the sound of birds outside, the warmth of a hand holding mine. Healing isn’t a race. It’s a gentle unfolding. And I’m so grateful to be unfolding with you beside me.</p>
+        </section>
+
+        <section id="story">
+            <h2>📖 A Quiet Truth: Why This Journey Began</h2>
+            <p>In Year 7, I was hit by a car. It changed my body in ways no one could have predicted. For years, I carried the pain silently — not because I was brave, but because I didn’t know how to say I was still hurting.</p>
+            <p>That accident led, over time, to complications that eventually required surgery. The road to recovery wasn’t just physical — it was emotional, spiritual, and deeply lonely at times.</p>
+            <p class="education-note">I share this not for sympathy, but so others — especially young people who’ve been through trauma — know: your body remembers. Your healing isn’t linear. And it’s okay to need help, even if it takes years to ask for it.</p>
+        </section>
+
+        <section id="gallery">
+            <h2>📸 Happy Memories & Visitor Messages</h2>
+            <p>Feel free to add your own memory or message in the form below — every word is a gift.</p>
+            <div class="gallery">
+                <img src="https://placehold.co/200x150/e6f4ff/333333?text=Sunlit+Chair" alt="A sunlit chair with a mug and a book">
+                <img src="https://placehold.co/200x150/d8e2dc/333333?text=Wildflowers" alt="A vase of wildflowers on the windowsill">
+                <img src="https://placehold.co/200x150/e8f5e9/333333?text=Hand-drawn+Card" alt="A hand-drawn card from a child, taped to the wall">
+                <img src="https://placehold.co/200x150/e6f4ff/333333?text=Tea+with+Friend" alt="A quiet moment with a friend, smiling over tea">
+            </div>
+        </section>
+
+        <section id="message-form">
+            <h2>💬 Send a Note of Love</h2>
+            <p>Your words are medicine here.</p>
+            <form>
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" rows="4" placeholder="Share a kind word, memory, or wish..."></textarea>
+                </div>
+                <button type="submit">Send Well Wishes</button>
+            </form>
+        </section>
+
+        <section id="quotes">
+            <h2>🌿 Gentle Reminders for the Journey</h2>
+            <div class="quote">
+                <p>"Healing doesn't mean going back to who you were. It means becoming who you were meant to become."</p>
+            </div>
+            <div class="quote">
+                <p>"Rest is not laziness. It is reverence."</p>
+            </div>
+            <div class="quote">
+                <p>"You don't have to be strong all the time. Just be present. That's enough."</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>This space is not about the accident. It’s about what came after — the quiet courage, the patient healing, and the community that showed up when it mattered most.</p>
+            <p>Sumbodhi is healing — and so are all of you, for showing up.</p>
+            <p>With love and gratitude,</p>
+            <p>— Sumbodhi</p>
+        </footer>
+    </div>
+</body>
+</html>
